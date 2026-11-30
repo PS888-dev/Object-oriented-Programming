@@ -15,5 +15,6 @@ public class Ex1 {
         IO.println("Gender:  Maie ");
         IO.println("Age:  19 ");
         IO.println("Room:  IT1_RC ");
+        IO.println("Room:  IT1_RC ");
     }
 }
