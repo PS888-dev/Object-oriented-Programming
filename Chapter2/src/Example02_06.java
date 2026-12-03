@@ -18,5 +18,7 @@ public class Example02_06 {
         info += "New data person : " + person.name + " " + person.surname;
         info += ", " + person.age + " year old.\n";
         IO.println(info);
+        IO.println(info);
+        IO.println(info);
     }
 }
