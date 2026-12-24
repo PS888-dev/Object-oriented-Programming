@@ -3,9 +3,8 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/Chapter 1/Chapter 1.iml" filepath="$PROJECT_DIR$/Chapter 1/Chapter 1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter 2/Chapter 2.iml" filepath="$PROJECT_DIR$/Chapter 2/Chapter 2.iml" />
       <module fileurl="file://$PROJECT_DIR$/Chapter 3/Chapter 3.iml" filepath="$PROJECT_DIR$/Chapter 3/Chapter 3.iml" />
-      <module fileurl="file://$PROJECT_DIR$/Chapter2/Chapter2.iml" filepath="$PROJECT_DIR$/Chapter2/Chapter2.iml" />
-      <module fileurl="file://$PROJECT_DIR$/Chapter 1/OOP.iml" filepath="$PROJECT_DIR$/Chapter 1/OOP.iml" />
     </modules>
   </component>
 </project>
